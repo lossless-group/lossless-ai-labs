@@ -26,6 +26,7 @@ Sources rolled up:
 - `studies/agent-workspace-bundles`
 - `studies/content-authoring-tools`
 - `studies/conversational-ui-and-native-shells`
+- `studies/curriculum-design-interoperability-standards`
 - `studies/memory-layers-for-agents`
 - `studies/open-specs-and-standards`
 - `studies/sync-and-content-version-control`

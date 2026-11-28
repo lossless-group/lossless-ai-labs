@@ -97,3 +97,6 @@
 [submodule "studies/agent-skill-packs"]
 	path = studies/agent-skill-packs
 	url = https://github.com/lossless-group/study-agent-skill-packs.git
+[submodule "studies/curriculum-design-interoperability-standards"]
+	path = studies/curriculum-design-interoperability-standards
+	url = https://github.com/lossless-group/study-curriculum-design-interoperability-standards.git

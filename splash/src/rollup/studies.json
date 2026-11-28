@@ -480,6 +480,300 @@
     ]
   },
   {
+    "dir": "curriculum-design-interoperability-standards",
+    "question": "How do existing standards, platforms and plain-text projects model curriculum (outcomes, objectives and competencies; sequencing and prerequisites; learning objects; sessions; assessment; credentials; packaging and interchange), so we can design curricula-v: an open, plain-text standard for authoring curriculum as files, with rich relationships between files and heavy remixability?",
+    "pinned": [
+      {
+        "slug": "caliper-spec",
+        "url": "https://github.com/1EdTech/caliper-spec",
+        "owner": "1EdTech",
+        "name": "caliper-spec"
+      },
+      {
+        "slug": "carpentries-sandpaper",
+        "url": "https://github.com/carpentries/sandpaper",
+        "owner": "carpentries",
+        "name": "sandpaper"
+      },
+      {
+        "slug": "carpentries-workbench-template-md",
+        "url": "https://github.com/carpentries/workbench-template-md",
+        "owner": "carpentries",
+        "name": "workbench-template-md"
+      },
+      {
+        "slug": "catapult",
+        "url": "https://github.com/adlnet/CATAPULT",
+        "owner": "adlnet",
+        "name": "CATAPULT"
+      },
+      {
+        "slug": "cc2olx",
+        "url": "https://github.com/openedx/cc2olx",
+        "owner": "openedx",
+        "name": "cc2olx"
+      },
+      {
+        "slug": "ceds-elements",
+        "url": "https://github.com/CEDStandards/CEDS-Elements",
+        "owner": "CEDStandards",
+        "name": "CEDS-Elements"
+      },
+      {
+        "slug": "citolab-qti-components",
+        "url": "https://github.com/Citolab/qti-components",
+        "owner": "Citolab",
+        "name": "qti-components"
+      },
+      {
+        "slug": "cmi5-spec",
+        "url": "https://github.com/AICC/CMI-5_Spec_Current",
+        "owner": "AICC",
+        "name": "CMI-5_Spec_Current"
+      },
+      {
+        "slug": "common-cartridge-viewer",
+        "url": "https://github.com/instructure/common-cartridge-viewer",
+        "owner": "instructure",
+        "name": "common-cartridge-viewer"
+      },
+      {
+        "slug": "credential-engine-schema",
+        "url": "https://github.com/CredentialEngine/Schema-Development",
+        "owner": "CredentialEngine",
+        "name": "Schema-Development"
+      },
+      {
+        "slug": "ed-fi-data-standard",
+        "url": "https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard",
+        "owner": "Ed-Fi-Alliance-OSS",
+        "name": "Ed-Fi-Data-Standard"
+      },
+      {
+        "slug": "freecodecamp",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+        "owner": "freeCodeCamp",
+        "name": "freeCodeCamp"
+      },
+      {
+        "slug": "h5p-php-library",
+        "url": "https://github.com/h5p/h5p-php-library",
+        "owner": "h5p",
+        "name": "h5p-php-library"
+      },
+      {
+        "slug": "kolibri-studio",
+        "url": "https://github.com/learningequality/studio",
+        "owner": "learningequality",
+        "name": "studio"
+      },
+      {
+        "slug": "le-utils",
+        "url": "https://github.com/learningequality/le-utils",
+        "owner": "learningequality",
+        "name": "le-utils"
+      },
+      {
+        "slug": "liascript",
+        "url": "https://github.com/LiaScript/LiaScript",
+        "owner": "LiaScript",
+        "name": "LiaScript"
+      },
+      {
+        "slug": "libretexts",
+        "url": "https://github.com/LibreTexts/Libretext",
+        "owner": "LibreTexts",
+        "name": "Libretext"
+      },
+      {
+        "slug": "linkml",
+        "url": "https://github.com/linkml/linkml",
+        "owner": "linkml",
+        "name": "linkml"
+      },
+      {
+        "slug": "lrmi",
+        "url": "https://github.com/dcmi/lrmi",
+        "owner": "dcmi",
+        "name": "lrmi"
+      },
+      {
+        "slug": "markdowndb",
+        "url": "https://github.com/flowershow/markdowndb",
+        "owner": "flowershow",
+        "name": "markdowndb"
+      },
+      {
+        "slug": "metacademy",
+        "url": "https://github.com/metacademy/metacademy-application",
+        "owner": "metacademy",
+        "name": "metacademy-application"
+      },
+      {
+        "slug": "multi-version-common-cartridge",
+        "url": "https://github.com/vhl/multi_version_common_cartridge",
+        "owner": "vhl",
+        "name": "multi_version_common_cartridge"
+      },
+      {
+        "slug": "obsidian-dataview",
+        "url": "https://github.com/blacksmithgu/obsidian-dataview",
+        "owner": "blacksmithgu",
+        "name": "obsidian-dataview"
+      },
+      {
+        "slug": "ocw-hugo-themes",
+        "url": "https://github.com/mitodl/ocw-hugo-themes",
+        "owner": "mitodl",
+        "name": "ocw-hugo-themes"
+      },
+      {
+        "slug": "ocw-studio",
+        "url": "https://github.com/mitodl/ocw-studio",
+        "owner": "mitodl",
+        "name": "ocw-studio"
+      },
+      {
+        "slug": "odin-project-curriculum",
+        "url": "https://github.com/TheOdinProject/curriculum",
+        "owner": "TheOdinProject",
+        "name": "curriculum"
+      },
+      {
+        "slug": "openbadges-specification",
+        "url": "https://github.com/1EdTech/openbadges-specification",
+        "owner": "1EdTech",
+        "name": "openbadges-specification"
+      },
+      {
+        "slug": "opencase",
+        "url": "https://github.com/1EdTech/OpenCASE",
+        "owner": "1EdTech",
+        "name": "OpenCASE"
+      },
+      {
+        "slug": "openedx-core",
+        "url": "https://github.com/openedx/openedx-core",
+        "owner": "openedx",
+        "name": "openedx-core"
+      },
+      {
+        "slug": "openedx-demo-course",
+        "url": "https://github.com/openedx/openedx-demo-course",
+        "owner": "openedx",
+        "name": "openedx-demo-course"
+      },
+      {
+        "slug": "opensalt",
+        "url": "https://github.com/opensalt/opensalt",
+        "owner": "opensalt",
+        "name": "opensalt"
+      },
+      {
+        "slug": "openstax-cnxml",
+        "url": "https://github.com/openstax/cnxml",
+        "owner": "openstax",
+        "name": "cnxml"
+      },
+      {
+        "slug": "openstax-osbooks-biology-bundle",
+        "url": "https://github.com/openstax/osbooks-biology-bundle",
+        "owner": "openstax",
+        "name": "osbooks-biology-bundle"
+      },
+      {
+        "slug": "oppia",
+        "url": "https://github.com/oppia/oppia",
+        "owner": "oppia",
+        "name": "oppia"
+      },
+      {
+        "slug": "osmt",
+        "url": "https://github.com/CredentialEngine/osmt",
+        "owner": "CredentialEngine",
+        "name": "osmt"
+      },
+      {
+        "slug": "pathmx-paths",
+        "url": "https://github.com/pathmx/pathmx-paths",
+        "owner": "pathmx",
+        "name": "pathmx-paths"
+      },
+      {
+        "slug": "pretext",
+        "url": "https://github.com/PreTeXtBook/pretext",
+        "owner": "PreTeXtBook",
+        "name": "pretext"
+      },
+      {
+        "slug": "qti-examples",
+        "url": "https://github.com/1EdTech/qti-examples",
+        "owner": "1EdTech",
+        "name": "qti-examples"
+      },
+      {
+        "slug": "qti3-item-player",
+        "url": "https://github.com/amp-up-io/qti3-item-player",
+        "owner": "amp-up-io",
+        "name": "qti3-item-player"
+      },
+      {
+        "slug": "quarto-cli",
+        "url": "https://github.com/quarto-dev/quarto-cli",
+        "owner": "quarto-dev",
+        "name": "quarto-cli"
+      },
+      {
+        "slug": "ricecooker",
+        "url": "https://github.com/learningequality/ricecooker",
+        "owner": "learningequality",
+        "name": "ricecooker"
+      },
+      {
+        "slug": "runestone-rs",
+        "url": "https://github.com/RunestoneInteractive/rs",
+        "owner": "RunestoneInteractive",
+        "name": "rs"
+      },
+      {
+        "slug": "saylor-course-backups",
+        "url": "https://github.com/saylordotorg/course_backups",
+        "owner": "saylordotorg",
+        "name": "course_backups"
+      },
+      {
+        "slug": "schemaorg",
+        "url": "https://github.com/schemaorg/schemaorg",
+        "owner": "schemaorg",
+        "name": "schemaorg"
+      },
+      {
+        "slug": "scorm-2004-4ed-sample-rte",
+        "url": "https://github.com/adlnet/SCORM-2004-4ed-SampleRTE",
+        "owner": "adlnet",
+        "name": "SCORM-2004-4ed-SampleRTE"
+      },
+      {
+        "slug": "xapi-profiles",
+        "url": "https://github.com/adlnet/xapi-profiles",
+        "owner": "adlnet",
+        "name": "xapi-profiles"
+      },
+      {
+        "slug": "xapi-spec",
+        "url": "https://github.com/adlnet/xAPI-Spec",
+        "owner": "adlnet",
+        "name": "xAPI-Spec"
+      },
+      {
+        "slug": "zk",
+        "url": "https://github.com/zk-org/zk",
+        "owner": "zk-org",
+        "name": "zk"
+      }
+    ]
+  },
+  {
     "dir": "data-analytics-specifications-and-standards",
     "question": "What conventions exist for open, machine-validatable specifications and standards across the data-analytics stack — for describing datasets, fields, dialects, columnar storage formats, in-memory data formats, and grammars of graphics — and what can we learn from the mature exemplars before designing our own?",
     "pinned": [

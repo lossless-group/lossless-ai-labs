@@ -153,3 +153,11 @@ re-derived. The study is the project's institutional memory for that domain.
   (containerd, Podman, Apple `container`, gVisor, Firecracker, E2B,
   Cloudflare Sandbox SDK, Pyodide). Promoted to
   `lossless-group/study-agent-workspace-bundles`.
+- [curriculum-design-interoperability-standards](./curriculum-design-interoperability-standards)
+  — how do standards, platforms and plain-text projects model curriculum
+  (objectives and competencies, prerequisites, learning objects, sessions,
+  assessment, credentials, packaging), so we can design curricula-v, an
+  open, plain-text, remixable curriculum standard? (CASE, CTDL, Common
+  Cartridge, OLX, cmi5, QTI, Open Badges, xAPI, schema.org/LRMI, PathMX,
+  freeCodeCamp, OpenStax, Kolibri, LiaScript, PreTeXt, Dataview, LinkML, …).
+  Promoted to `lossless-group/study-curriculum-design-interoperability-standards`.
