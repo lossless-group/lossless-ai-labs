@@ -26,6 +26,7 @@ list — this is a snapshot):
 | `dididecks-ai/` | slide-deck operating system for due-diligence-grade content; client engagements nested under `client-sites/`, which never roll up to any public surface |
 | `memopop-ai/` | multi-agent investment-memo orchestration (LangGraph) |
 | `flave-ai/` | flave, an agent-native document format and editor (repo: `lossless-group/flave`); early build, Tauri desktop app over LFM |
+| `curricula-v/` | curricula-v, a plain-text open standard for writing curriculum (repo: `lossless-group/curricula-v`, **private for now**); exploration stage. Grounded in `studies/curriculum-design-interoperability-standards/`; flave will author and render it |
 | `corpora-builder/` | capture, triage, fetch, and quality-check source corpora (Python + FastAPI, corpora mirrored to R2); born inside augment-it, now its own product. See `context-v/reminders/Corpora-Builder-Is-Not-Augment-It-Tooling.md` |
 | `context-vigilance-kit/` | the installable context-v plugin, templates, and starters (fresh repo, 2026-10-01). The tree-wide corpus, Chroma DB, and ingesters moved to `../context-v-corpus/` at the anchor root |
 | `hope-ai/` | agent skill, templates, and scripts for the ChoiceCenter 100-day Personal Strategic Plan (PSP); not an app (fresh repo, 2026-10-02) |

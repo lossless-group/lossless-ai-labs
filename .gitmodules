@@ -100,3 +100,6 @@
 [submodule "studies/curriculum-design-interoperability-standards"]
 	path = studies/curriculum-design-interoperability-standards
 	url = https://github.com/lossless-group/study-curriculum-design-interoperability-standards.git
+[submodule "curricula-v"]
+	path = curricula-v
+	url = https://github.com/lossless-group/curricula-v.git
