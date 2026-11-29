@@ -370,6 +370,12 @@
         "name": "Pluto.jl"
       },
       {
+        "slug": "runestone",
+        "url": "https://github.com/simonbs/runestone",
+        "owner": "simonbs",
+        "name": "runestone"
+      },
+      {
         "slug": "silverbullet",
         "url": "https://github.com/silverbulletmd/silverbullet",
         "owner": "silverbulletmd",
