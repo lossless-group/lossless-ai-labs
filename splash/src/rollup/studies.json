@@ -118,6 +118,12 @@
         "name": "OpenHands"
       },
       {
+        "slug": "openmausbot",
+        "url": "https://github.com/milind-soni/OpenMausBot",
+        "owner": "milind-soni",
+        "name": "OpenMausBot"
+      },
+      {
         "slug": "pi",
         "url": "https://github.com/earendil-works/pi",
         "owner": "earendil-works",
