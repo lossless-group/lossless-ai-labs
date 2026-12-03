@@ -268,6 +268,12 @@
         "name": "AFFiNE"
       },
       {
+        "slug": "alexandrie",
+        "url": "https://github.com/Smaug6739/Alexandrie",
+        "owner": "Smaug6739",
+        "name": "Alexandrie"
+      },
+      {
         "slug": "anytype-ts",
         "url": "https://github.com/anyproto/anytype-ts",
         "owner": "anyproto",

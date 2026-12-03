@@ -6,6 +6,7 @@ from_path: "context-v/profiles/index.md"
 # Profiles
 
 * [AFFiNE — Profile](Profile__AFFiNE.md) - The CRDT block tree is the truth and Markdown is a guest — but a well-mannered one: when the file and the doc disagree in a way a three-way merge can't express, AFFiNE writes a review candidate instead of guessing.
+* [Alexandrie — Profile](Profile__Alexandrie.md) - The only team wiki here that stores Markdown as Markdown, but in MySQL rows, behind a browser login, and with whoever saves last winning.
 * [Anytype — Profile](Profile__Anytype.md) - No files at all, and the most deliberate agent door of the four: a localhost JSON API with per-space, read-or-write grants that the human approves, and a one-click MCP config pointing at it.
 * [AppFlowy — Profile](Profile__AppFlowy.md) - The purest CRDT-as-truth entry in the study: every page, database and folder is a yrs document in an embedded RocksDB, reachable only through a Flutter FFI — and Markdown exists solely as an export menu item.
 * [Baalda — Profile](Profile__Baalda.md) - The plain-file-plus-CRDT promise is kept, but by making the file a port rather than the truth: every disk edit is diffed into a Yjs Y.Text, and the CRDT decides what the file says next.
