@@ -103,3 +103,6 @@
 [submodule "curricula-v"]
 	path = curricula-v
 	url = https://github.com/lossless-group/curricula-v.git
+[submodule "skill-packs-hub"]
+	path = skill-packs-hub
+	url = https://github.com/lossless-group/skills-packs-hub.git
