@@ -3,6 +3,8 @@
     "chroma": {
       "command": "uvx",
       "args": [
+        "--with",
+        "pydantic<2.13",
         "chroma-mcp",
         "--client-type",
         "persistent",
