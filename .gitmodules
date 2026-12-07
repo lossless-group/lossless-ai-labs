@@ -106,3 +106,7 @@
 [submodule "skill-packs-hub"]
 	path = skill-packs-hub
 	url = https://github.com/lossless-group/skills-packs-hub.git
+[submodule "lasso-agents"]
+	path = lasso-agents
+	url = https://github.com/lossless-group/lasso-agents.git
+	branch = main
