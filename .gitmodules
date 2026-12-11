@@ -110,3 +110,7 @@
 	path = lasso-agents
 	url = https://github.com/lossless-group/lasso-agents.git
 	branch = main
+[submodule "mcps/thesispop-mcp"]
+	path = mcps/thesispop-mcp
+	url = https://github.com/lossless-group/thesispop-mcp.git
+	branch = development
