@@ -111,7 +111,7 @@ print-*out*, not PDF-*in*. Play-from-their-PDF is net-new work. This is why it's
 
 ### From the `crawl-fetch-ingest` skill — the company card
 
-`dididecks-ai/context-v/agent-skills/crawl-fetch-ingest/scripts/og-fetch.ts` is a ready
+`dididecks-ai/context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/scripts/og-fetch.ts` is a ready
 OpenGraph.io wrapper: reads `OPENGRAPH_IO_API_KEY` from env, takes a URL, supports
 `--cache-dir` with sha1-keyed JSON caching, prints JSON to stdout, non-zero exit on error.
 That is precisely the right-hand column — their own image, their own title, their own
@@ -179,7 +179,7 @@ the results are committed and the deck builds without network:
 ```bash
 cd /Users/mpstaton/code/lossless-monorepo/ai-labs/dididecks-ai/client-sites/lossless-decks
 # one call per deal; cache dir is committed so builds are offline-safe
-../../context-v/agent-skills/crawl-fetch-ingest/scripts/og-fetch.ts \
+../../context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/scripts/og-fetch.ts \
   "https://example.com" --cache-dir ./src/data/og-cache
 ```
 
@@ -401,7 +401,7 @@ be written only after a second, different engagement uses it — one run is an a
 ## See also
 
 - `[[Study-Agent-Harnesses-and-Conversational-UI-Before-Cross-Product-Shell]]`
-- `dididecks-ai/context-v/agent-skills/crawl-fetch-ingest/SKILL.md`
+- `dididecks-ai/context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/SKILL.md`
 - `memopop-ai/apps/memopop-orchestrator/context-v/specs/Deck-Analyzer-Agent.md`
 - `memopop-ai/apps/memopop-orchestrator/context-v/specs/Introducing-a-PDF-Parser-Agent.md`
 - `dididecks-ai/apps/deck-shell/src/types/index.ts` — the `scrollPagesRoot` scan contract
