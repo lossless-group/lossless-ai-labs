@@ -1108,6 +1108,12 @@
         "name": "gsd-core"
       },
       {
+        "slug": "icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "owner": "RinDig",
+        "name": "icm-architect"
+      },
+      {
         "slug": "llms-txt",
         "url": "https://github.com/AnswerDotAI/llms-txt",
         "owner": "AnswerDotAI",
