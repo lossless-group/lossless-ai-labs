@@ -2,13 +2,14 @@
 title: "Install Auth Across Applied AI Labs Apps"
 lede: "Don't re-derive the auth pattern — astro-knots already shipped it. This is the ai-labs handle: what to pull in, which DB, what to translate."
 date_created: 2026-06-05
-date_modified: 2026-06-05
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
   - Claude Code on Claude Opus 4.7 (1M context)
 semantic_version: 0.0.0.2
-status: Draft
+status: Superseded
+superseded_by: "[[Id-Didi-Sh-Identity-Service]]"
 tags:
   - Blueprint
   - Authentication

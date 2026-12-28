@@ -1,6 +1,6 @@
 ---
 date_created: 2025-04-25
-date_modified: 2025-08-22
+date_modified: 2026-12-28
 site_uuid: b2b1a5ce-f3e5-465f-a5a1-a4a196f66032
 hex_code: 41cjyj
 publish: false
@@ -10,6 +10,8 @@ at_semantic_version: 0.0.0.1
 authors:
   - Michael Staton
 type: Explorations
+status: Superseded
+superseded_by: "[[Create-a-new-Study]]"
 ---
 
 ```bash

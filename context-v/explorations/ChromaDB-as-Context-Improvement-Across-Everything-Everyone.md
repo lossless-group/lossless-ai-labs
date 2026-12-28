@@ -2,7 +2,7 @@
 title: "ChromaDB as Context Improvement Across Everything, Everyone"
 lede: "A founding-team demo reframed Chroma: not a place to put embeddings, but an ingestion layer for agent traces and session transcripts."
 date_created: 2026-05-07
-date_modified: 2026-05-07
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -15,7 +15,9 @@ tags:
   - Memory-Layers
   - MCP
   - Ingestion-Agents
-status: Open
+status: Shipped
+post_ship_note: "Option A is built and now lives in context-v-corpus."
+date_first_published: 2026-05-08
 site_uuid: f6facba2-09c4-4d49-b89a-a3a45805d142
 hex_code: pn48cz
 date_authored_initial_draft: 2026-05-07

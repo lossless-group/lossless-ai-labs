@@ -1,10 +1,12 @@
 ---
 title: "SurrealDB MCP + a verification skill — querying augment-it's canonical layer directly, starting with FreedomFest 2026"
 date_created: 2026-07-07
-date_modified: 2026-07-07
+date_modified: 2026-12-28
 authors:
   - Michael Staton
-status: Draft
+status: Shipped
+post_ship_note: "The finished copy of this plan is in augment-it."
+date_first_published: 2026-07-07
 tags:
   - Plan
   - MCP

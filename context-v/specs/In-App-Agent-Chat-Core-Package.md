@@ -5,9 +5,11 @@ date_authored_initial_draft: 2026-05-17
 date_authored_current_draft: 2026-05-17
 date_authored_final_draft:
 date_first_published:
-date_last_updated: 2026-05-17
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.0.1
-status: Draft
+status: Superseded
+status_note: "The shared package was never built. augment-it built its own chat from the replacing plan."
+superseded_by: "[[In-App-Chat-v0-0-1-for-Augment-It]]"
 augmented_with:
   - Claude Code (Opus 4.7)
 category: Specification
@@ -26,7 +28,7 @@ tags:
 authors:
   - Michael Staton
 date_created: 2026-05-17
-date_modified: 2026-05-17
+date_modified: 2026-12-28
 site_uuid: c3e50dcd-14b1-4550-acdd-7da8f9b02c54
 hex_code: z2zlyz
 publish: true

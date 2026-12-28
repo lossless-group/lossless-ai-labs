@@ -2,7 +2,7 @@
 title: "In-App Agent Chat — Walking Skeleton Plan"
 lede: "One session's work: scaffold the package, do the Chroma tenant migration, and ship `slide.read` end-to-end as proof the abstractions hold."
 date_created: 2026-05-18
-date_modified: 2026-05-18
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -15,7 +15,9 @@ tags:
   - Chroma-Multi-Tenant
   - Dididecks
   - Package-Scaffold
-status: Draft
+status: Superseded
+status_note: "The shared package was never built. augment-it built its own chat from the replacing plan."
+superseded_by: "[[In-App-Chat-v0-0-1-for-Augment-It]]"
 site_uuid: 3723a8e9-8bdd-4320-8db3-8a1911d666dd
 hex_code: bnlba0
 date_authored_initial_draft: 2026-05-18

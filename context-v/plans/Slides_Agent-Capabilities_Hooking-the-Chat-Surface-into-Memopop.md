@@ -2,7 +2,7 @@
 title: "Agent Capabilities — Hooking the Chat Surface into Memopop"
 lede: "How the In-App Agent Chat pattern maps onto memopop-ai: where each layer lands in the repo, and the smallest read-only proof-of-life."
 date_created: 2026-05-18
-date_modified: 2026-05-18
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -16,7 +16,9 @@ tags:
   - Walking-Skeleton
   - Capability-Registry
   - Team-Onboarding
-status: Draft
+status: Superseded
+status_note: "The replacing plan lives in memopop-ai and is not built yet."
+superseded_by: "[[In-App-Chat-Surface-for-Memopop-Native]]"
 site_uuid: ffb238a0-27ba-4f6d-bb12-fe561bc20f45
 hex_code: tkz2nt
 date_authored_initial_draft: 2026-05-18

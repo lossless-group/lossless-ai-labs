@@ -2,7 +2,7 @@
 title: "Context Vigilance Splash Page — Narrative Brief"
 lede: "Designer brief for the Context Vigilance splash. The functional plumbing exists; the structural skills are codified elsewhere. This doc is only about the *story* — the four-act narrative arc and the emotional move each act should produce."
 date_created: 2026-05-08
-date_modified: 2026-05-08
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -15,7 +15,9 @@ tags:
   - UI-Design
   - Context-Vigilance
   - Marketing-Copy
-status: Draft
+status: Shipped
+post_ship_note: "Built in the context-vigilance-kit splash. The corpus act moved to the context-v-corpus splash."
+date_first_published: 2026-10-05
 site_uuid: c0e854c8-90de-4a70-bac3-a3de7ac49e1c
 hex_code: xddw9n
 date_authored_initial_draft: 2026-05-08

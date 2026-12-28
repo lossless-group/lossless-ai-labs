@@ -2,7 +2,7 @@
 title: "Study Agent Harnesses + Conversational UI, Then Decide the Cross-Product Native Shell"
 lede: "Pin two studies and audit in-house prior art before designing a Tauri shell that swaps context across three apps. No code lands here."
 date_created: 2026-07-13
-date_modified: 2026-07-13
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -18,7 +18,8 @@ tags:
   - Memopop-Native
   - Augment-It
   - Dididecks-AI
-status: Draft
+status: Shipped
+date_first_published: 2026-07-13
 site_uuid: 8d875579-1d7a-4f63-a430-018f0985aa51
 hex_code: 7ogk6u
 date_authored_initial_draft: 2026-07-13

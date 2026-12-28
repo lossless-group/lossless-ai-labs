@@ -2,13 +2,16 @@
 title: "id.didi.sh — the Didi Identity Service"
 lede: "One owned identity service: headless-first API, a signed session cookie on `.didi.sh`, invite-only accounts — built on Elixir/Phoenix."
 date_created: 2026-07-06
-date_modified: 2026-08-23
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
   - Claude Code on Claude Fable 5
 semantic_version: 0.0.3.0
 status: Implementing
+supersedes:
+  - "[[Shared-Auth-for-Applied-AI-Labs]]"
+  - "[[Install-Auth-Across-Applied-AI-Labs-Apps]]"
 category: Specification
 tags:
   - Spec

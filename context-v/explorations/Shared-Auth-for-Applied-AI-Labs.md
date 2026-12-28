@@ -2,7 +2,7 @@
 title: "Shared Auth for Applied AI Labs"
 lede: "Three sibling apps need login; none is at Auth0/Clerk scale. A small owned system: OAuth, invites, org-scoped roles, a roll-up seam."
 date_created: 2026-05-17
-date_modified: 2026-07-06
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -26,7 +26,8 @@ tags:
   - SvelteKit
   - libSQL
   - Turso
-status: Draft
+status: Superseded
+superseded_by: "[[Id-Didi-Sh-Identity-Service]]"
 site_uuid: 7c881567-0039-437a-8287-3ee42fdd61d7
 hex_code: itj5h0
 date_authored_initial_draft: 2026-05-17

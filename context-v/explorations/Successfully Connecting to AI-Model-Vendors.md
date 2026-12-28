@@ -1,6 +1,6 @@
 ---
 date_created: 2025-03-24
-date_modified: 2025-08-22
+date_modified: 2026-12-28
 tags: [Model-APIs, LLM-Gateways, API-Based-Services]
 site_uuid: 38562a36-1195-4b00-acbf-37b67d6f3ced
 hex_code: 4zzpw0
@@ -12,6 +12,8 @@ at_semantic_version: 0.0.0.1
 authors:
   - Michael Staton
 type: Explorations
+status: Shipped
+date_first_published: 2025-04-17
 ---
 
 Made connection example for [[Tooling/AI-Toolkit/Model Producers/Groq|Groq]] with sample response object. 

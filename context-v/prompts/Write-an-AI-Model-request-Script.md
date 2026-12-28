@@ -4,15 +4,16 @@ lede: Guidelines for making API calls to LLM services like Claude, GPT-4, and Gr
 date_authored_initial_draft: 2025-04-14
 date_authored_current_draft: 2025-04-14
 date_authored_final_draft: 
-date_first_published: 
-date_last_updated: 
+date_first_published: 2025-05-05
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.0.1
-status: To-Do
+status: Shipped
+post_ship_note: "Built in Python instead of the planned TypeScript."
 augmented_with:
   - Windsurf Cascade on Claude 3.5 Sonnet
 category: Prompts
 date_created: 2025-04-16
-date_modified: 2025-07-28
+date_modified: 2026-12-28
 image_prompt: A script editor UI for making AI model API requests, with code snippets, API endpoints, and a preview of structured responses. Visuals include glowing neural network icons, request arrows, and a sense of technical automation.
 site_uuid: 2c903f2a-b144-48f1-a508-781bde9d6760
 tags: [AI-Human-Workflow, Model-APIs, LLM-Services, API-Integrations]
